@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="学前教育文献筛选工作台图标">
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="#F6F0E4"/>
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="none" stroke="#DED2C0" stroke-width="2"/>
+  <path d="M29 34c0-4.4 3.6-8 8-8h22v70H37c-4.4 0-8-3.6-8-8V34Z" fill="#1F3B32"/>
+  <path d="M99 34c0-4.4-3.6-8-8-8H69v70h22c4.4 0 8-3.6 8-8V34Z" fill="#2F6B55" opacity="0.62"/>
+  <path d="M64 26v70" stroke="#F6F0E4" stroke-width="3" stroke-linecap="round" opacity="0.85"/>
+  <circle cx="82" cy="78" r="17" fill="none" stroke="#C76B2A" stroke-width="8"/>
+  <path d="m94 90 13 13" stroke="#C76B2A" stroke-width="8" stroke-linecap="round"/>
+  <path d="M38 43h16M38 54h16M38 65h10" stroke="#F6F0E4" stroke-width="4" stroke-linecap="round" opacity="0.75"/>
+</svg>
