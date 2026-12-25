@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Preschool literature screening desk",
+    "description": "Open a screening workbench from the sidebar: save a research direction and inclusion/exclusion criteria, paste records with abstracts or full text, and screen each one semantically with the Harness model. Relevance, quality clues, and manual priority stay separate, with a comparison table, notes, and Markdown/JSON export. Projects stay in this browser; demo items are fictional test material, not real papers.",
+    "detail": "docs/DETAIL.md"
+  }
+}
