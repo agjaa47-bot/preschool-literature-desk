@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" role="img" aria-label="米白底、墨绿文献卡片与暖橙筛选标记的工作台示意图">
+  <rect width="640" height="300" fill="#F6F0E4"/>
+  <circle cx="574" cy="58" r="70" fill="#F5DFCA" opacity="0.7"/>
+  <circle cx="86" cy="260" r="84" fill="#E5EEE7" opacity="0.8"/>
+  <rect x="38" y="34" width="236" height="232" rx="18" fill="#FFFBF3" stroke="#DED2C0" stroke-width="2"/>
+  <rect x="56" y="52" width="76" height="9" rx="4.5" fill="#C76B2A"/>
+  <rect x="56" y="70" width="142" height="6" rx="3" fill="#D9CDBA"/>
+  <rect x="56" y="94" width="198" height="48" rx="10" fill="#F6F0E4" stroke="#DED2C0"/>
+  <rect x="68" y="106" width="86" height="6" rx="3" fill="#1F3B32" opacity="0.8"/>
+  <rect x="68" y="120" width="140" height="5" rx="2.5" fill="#B9C6BE"/>
+  <rect x="56" y="152" width="198" height="48" rx="10" fill="#F6F0E4" stroke="#DED2C0"/>
+  <rect x="68" y="164" width="112" height="6" rx="3" fill="#1F3B32" opacity="0.65"/>
+  <rect x="68" y="178" width="128" height="5" rx="2.5" fill="#B9C6BE"/>
+  <rect x="56" y="210" width="198" height="38" rx="10" fill="#EEF3EA" stroke="#CFE0D3"/>
+  <circle cx="76" cy="229" r="7" fill="#2F6B55"/>
+  <rect x="92" y="223" width="92" height="5" rx="2.5" fill="#2F6B55" opacity="0.65"/>
+  <rect x="92" y="233" width="64" height="4" rx="2" fill="#2F6B55" opacity="0.35"/>
+
+  <path d="M306 146h42" stroke="#C76B2A" stroke-width="5" stroke-linecap="round"/>
+  <path d="m339 135 12 11-12 11" fill="none" stroke="#C76B2A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="360" y="42" width="242" height="52" rx="12" fill="#FFFBF3" stroke="#DED2C0" stroke-width="2"/>
+  <circle cx="382" cy="68" r="8" fill="#2F6B55"/>
+  <rect x="398" y="58" width="112" height="7" rx="3.5" fill="#1F3B32" opacity="0.8"/>
+  <rect x="398" y="72" width="154" height="5" rx="2.5" fill="#B9C6BE"/>
+  <rect x="556" y="56" width="30" height="22" rx="11" fill="#E5EEE7"/>
+  <circle cx="571" cy="67" r="4" fill="#2F6B55"/>
+
+  <rect x="360" y="108" width="242" height="52" rx="12" fill="#FFFBF3" stroke="#DED2C0" stroke-width="2"/>
+  <circle cx="382" cy="134" r="8" fill="#C76B2A"/>
+  <rect x="398" y="124" width="96" height="7" rx="3.5" fill="#1F3B32" opacity="0.8"/>
+  <rect x="398" y="138" width="134" height="5" rx="2.5" fill="#B9C6BE"/>
+  <rect x="556" y="122" width="30" height="22" rx="11" fill="#F5DFCA"/>
+  <circle cx="571" cy="133" r="4" fill="#C76B2A"/>
+
+  <rect x="360" y="174" width="242" height="52" rx="12" fill="#FFFBF3" stroke="#DED2C0" stroke-width="2"/>
+  <circle cx="382" cy="200" r="8" fill="#7A6A58"/>
+  <rect x="398" y="190" width="124" height="7" rx="3.5" fill="#1F3B32" opacity="0.65"/>
+  <rect x="398" y="204" width="102" height="5" rx="2.5" fill="#B9C6BE"/>
+  <rect x="556" y="188" width="30" height="22" rx="11" fill="#F0E8DB"/>
+  <circle cx="571" cy="199" r="4" fill="#7A6A58"/>
+
+  <path d="M360 252h242" stroke="#DED2C0" stroke-width="2" stroke-dasharray="5 6"/>
+  <rect x="360" y="262" width="128" height="16" rx="8" fill="#E5EEE7"/>
+  <rect x="500" y="262" width="102" height="16" rx="8" fill="#F5DFCA"/>
+  <circle cx="48" cy="44" r="9" fill="none" stroke="#2F6B55" stroke-width="3" opacity="0.7"/>
+  <path d="m55 51 8 8" stroke="#2F6B55" stroke-width="3" stroke-linecap="round" opacity="0.7"/>
+</svg>
